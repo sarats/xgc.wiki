@@ -1,11 +1,12 @@
-Nvprof helper script is included below. 
-This can be included while launching the application to collect the desired metrics.
+These are instructions on including a nvprof helper script to collect GPU performance
+data. 
+It should be included while launching the application to collect the desired metrics.
+
 e.g., `jsrun -n 768 -r 6 -a 1 -g 1 -c 7 -b rs ./nvprof_helper.sh ./xgc-es-cab`
 
 The script can be configured to collect data on selected rank(s).
 
-
-# nvprof_helpers.sh
+# nvprof_helper.sh (click to download)
 ```bash
 #!/bin/bash
 
