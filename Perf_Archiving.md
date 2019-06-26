@@ -1,4 +1,4 @@
-Please seee the instructions below to enable performance archiving for your experiments on Summit.
+Please see the instructions below to enable performance archiving for your experiments on Summit.
 
 We are interested in collecting and analyzing performance data from production (and other) runs, 
 potentially for uploading into the PACE tool for easier navigation and visualization. 
@@ -32,14 +32,13 @@ for example:
 
 ## Notes 
  
-a) pre_jsrun_env.summit is empty (though not for other system, e.g. pre_aprun_env.titan sets some 
+* pre_jsrun_env.summit is empty (though not for other system, e.g. pre_aprun_env.titan sets some 
 MPICH environmentatl variables). It is recommended to include this prerun script as we may add 
 something to it in the future. 
  
-b) pre_jsrun.summit and post_jsrun.summit have a number of options, listed below. These options 
+* pre_jsrun.summit and post_jsrun.summit have a number of options, listed below. These options 
 should be set the same for both calls. The defaults are reasonable, and the only required parameter is -
-stdout (the default is xgc2.out, which is unlikely to ever be correct). 
- 
+stdout (the default is xgc2.out)
 ```
 #   -case <case name>                                                                                             
 #   -stdout <standard output from application>                                                                    
@@ -87,10 +86,10 @@ smaller captures data less often).
 script operation a little more efficient/accurate. For summit this has little impact though. 
 ```
 
-c) Use of these scripts ignores existing mon_in and perf_in (or the corresponding namelists in the input 
+* Use of these scripts ignores existing mon_in and perf_in (or the corresponding namelists in the input 
 file). If existing mon_in and perf_in files are in the run directory, they are saved by pre_jsrun.summit and 
 restored by post_jsrun.summit . 
  
-d) Similar scripts exist for some of the other production systems, e.g. Cori, Edison, Theta, and Titan.  
+* Similar scripts exist for some of the other production systems, e.g. Cori, Edison, Theta, and Titan.  
 
 
