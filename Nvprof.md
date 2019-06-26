@@ -6,7 +6,8 @@ e.g., `jsrun -n 768 -r 6 -a 1 -g 1 -c 7 -b rs ./nvprof_helper.sh ./xgc-es-cab`
 
 The script can be configured to collect data on selected rank(s).
 
-# nvprof_helper.sh (click to download)
+# nvprof_helper.sh 
+[Download](./files/nvprof_helper.sh)
 ```bash
 #!/bin/bash
 
