@@ -1,5 +1,5 @@
-These are instructions on including a nvprof helper script to collect GPU performance
-data. 
+These are instructions for a nvprof helper script to collect GPU performance
+data on Summit. 
 It should be included while launching the application to collect the desired metrics.
 
 e.g., `jsrun -n 768 -r 6 -a 1 -g 1 -c 7 -b rs ./nvprof_helper.sh ./xgc-es-cab`
