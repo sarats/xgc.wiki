@@ -3,6 +3,6 @@
   * [GPU Profiling on Summit](./Profiling_GPU) 
   * [GPU Kernel Analysis](./GPU_Kernels) 
   * [Performance Archiving](./Perf_Archiving)
-  * [nvprof tips](./Nvidia)
+  * [Using nvprof](./Nvprof)
 ***
 
