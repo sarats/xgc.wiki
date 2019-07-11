@@ -56,3 +56,8 @@ else
 "$@"
 fi
 ```
+
+
+## Tips
+- Bug fix for nvprof crashes after Summit software upgrade. 
+`jsrun nvprof --openmp-profiling off ./program`
